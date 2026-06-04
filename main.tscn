@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://di6jp4uphpvom"]
+
+[ext_resource type="PackedScene" uid="uid://yu0qn5e3c4oe" path="res://room.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://uq6261r2xeaa" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b3bge15dnbpqj" path="res://foyer.tscn" id="3_h2yge"]
+
+[node name="Main" type="Node3D"]
+
+[node name="Room" parent="." instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2.1)
+
+[node name="Player" parent="." instance=ExtResource("2_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 0)
+
+[node name="Foyer" parent="." instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048502535, 0, -0.11608529)

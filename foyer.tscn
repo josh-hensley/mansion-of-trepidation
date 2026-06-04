@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b3bge15dnbpqj"]
+
+[node name="Foyer" type="Node3D"]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="."]
+
+[node name="Floor" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.049999982, -5)
+size = Vector3(4, 0.1, 10)
+
+[node name="Wall" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 1.45, -5)
+size = Vector3(3, 0.1, 10)
+
+[node name="Doorway" type="CSGBox3D" parent="CSGCombiner3D/Wall"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5000002, -0.049999475, 3)
+operation = 2
+size = Vector3(2, 0.2, 1)
+
+[node name="Doorway2" type="CSGBox3D" parent="CSGCombiner3D/Wall"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40000033, 0, 0)
+operation = 2
+size = Vector3(2, 0.1, 1)
+
+[node name="Doorway3" type="CSGBox3D" parent="CSGCombiner3D/Wall"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40000033, 0, -3)
+operation = 2
+size = Vector3(2, 0.1, 1)
+
+[node name="Wall2" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 1.45, -5)
+size = Vector3(3, 0.1, 10)
+
+[node name="Doorway" type="CSGBox3D" parent="CSGCombiner3D/Wall2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39999998, 0, 3)
+operation = 2
+size = Vector3(2, 0.1, 1)
+
+[node name="Doorway2" type="CSGBox3D" parent="CSGCombiner3D/Wall2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40000033, 0, 0)
+operation = 2
+size = Vector3(2, 0.1, 1)
+
+[node name="Doorway3" type="CSGBox3D" parent="CSGCombiner3D/Wall2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40000033, 0, -3)
+operation = 2
+size = Vector3(2, 0.1, 1)
+
+[node name="Wall3" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, -1, 1, -4.371139e-08, 0, -4.371139e-08, -1, -4.371139e-08, 0, 1.45, -1.0927847e-07)
+size = Vector3(3, 0.1, 4)
+
+[node name="Doorway" type="CSGBox3D" parent="CSGCombiner3D/Wall3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45000005, 7.1054274e-15, 0)
+operation = 2
+size = Vector3(1.9, 0.1, 2)
+
+[node name="Wall4" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, -1, 1, -4.371139e-08, 0, -4.371139e-08, -1, -4.371139e-08, 0, 1.45, -10)
+size = Vector3(3, 0.1, 4)
+
+[node name="Doorway" type="CSGBox3D" parent="CSGCombiner3D/Wall4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45000005, 7.1054274e-15, 0)
+operation = 2
+size = Vector3(1.9, 0.1, 2)
